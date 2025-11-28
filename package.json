@@ -4,6 +4,7 @@
   "description": "password manager for machine test",
   "main": "index.js",
   "scripts": {
+    "start": "nodemon index",
     "test": "nodemon index"
   },
   "author": "shamil-tp",
